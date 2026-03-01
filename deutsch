@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع ثلجي - Snowy Template</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Cairo', 'Tajawal', sans-serif; background-color: #f9fbfd; color: #333; line-height: 1.6; }
+        a { text-decoration: none; color: #2c3e50; transition: color 0.3s; }
+        a:hover { color: #3498db; }
+        header { background: #fff; padding: 20px; text-align: center; border-bottom: 1px solid #e1e8ed; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        header h1 { font-size: 28px; margin-bottom: 10px; }
+        nav ul { list-style: none; padding: 0; }
+        nav ul li { display: inline-block; margin: 0 15px; font-weight: bold; }
+        .container { max-width: 1100px; margin: 30px auto; padding: 0 20px; display: flex; flex-wrap: wrap; }
+        .main-content { flex: 3; padding-left: 30px; }
+        .sidebar { flex: 1; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); height: fit-content; }
+        .post { background: #fff; padding: 25px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        .post h2 { font-size: 24px; margin-bottom: 10px; color: #2c3e50; border-bottom: 2px solid #3498db; display: inline-block; padding-bottom: 5px; }
+        footer { background: #2c3e50; color: #ecf0f1; text-align: center; padding: 20px; margin-top: 40px; }
+        @media (max-width: 768px) { .container { flex-direction: column; } .main-content { padding-left: 0; } }
+    </style>
+</head>
+<body>
+    <header>
+        <h1><a href="/">موقعي الثلجي</a></h1>
+        <nav><ul><li><a href="/">الرئيسية</a></li><li><a href="#">من نحن</a></li><li><a href="#">اتصل بنا</a></li></ul></nav>
+    </header>
+    <div class="container">
+        <div class="main-content">
+            <article class="post"><h2>مرحباً بكم في موقعنا</h2><p>هذا مثال على منشور جديد. يمكنك كتابة أي محتوى تريده هنا.</p></article>
+            <article class="post"><h2>منشور آخر</h2><p>هنا يمكنك إضافة المزيد من المحتوى والمقالات.</p></article>
+        </div>
+        <aside class="sidebar">
+            <h3>الأرشيف</h3><ul><li><a href="#">يناير 2024</a></li><li><a href="#">ديسمبر 2023</a></li></ul>
+            <br><h3>عن المدون</h3><p>مرحباً، هذا النص يمثل قسم التعريف بالمدون.</p>
+        </aside>
+    </div>
+    <footer><p>&copy; 2024 جميع الحقوق محفوظة</p></footer>
+</body>
+</html>
